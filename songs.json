@@ -125,6 +125,28 @@
       "tagline": "New release. Press play and hear it for yourself.",
       "spotifyTrackId": "6P71QTqORXxDv7vnzMJ9pJ",
       "appleMusicUrl": null
+    },
+    {
+      "id": "hold-my-phone",
+      "title": "Hold My Phone!",
+      "track": null,
+      "page": "song-hold-my-phone.html",
+      "cover": "hold-my-phone-spotlight.jpg",
+      "tagline": "Hold my phone and watch my purse... We outside!",
+      "spotifyTrackId": null,
+      "spotifyAlbumId": "3Jj0mGoE22jfUaJWjkA930",
+      "appleMusicUrl": null
+    },
+    {
+      "id": "stilettos-pumps",
+      "title": "Stilettos, Pumps in the Club",
+      "track": null,
+      "page": "song-stilettos-pumps.html",
+      "cover": "stilettos-cover.jpg",
+      "tagline": "Heels on. Homegirls out. Turn the club up.",
+      "spotifyTrackId": null,
+      "spotifyAlbumId": "3Jj0mGoE22jfUaJWjkA930",
+      "appleMusicUrl": null
     }
   ]
 }
